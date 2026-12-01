@@ -983,3 +983,7 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
 @supports not (overflow: clip) {
   .section-navy .split-media { position: static; }
 }
+
+/* Corpo clínico: bolinha azul centralizada na altura do texto (inclusive nos itens de 2 ou 3 linhas) */
+.doctor-list li { align-items: center; }
+.doctor-list li span { padding-top: 0; }
