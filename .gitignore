@@ -1,5 +1,5 @@
 # Materiais de referência que não devem ir para o repositório público
-# (cards dos médicos com fotos: aguardando versões em alta qualidade)
+# (cards dos médicos recebidos pelo WhatsApp)
 assets/WhatsApp*
 
 # Configuração local do editor/preview
@@ -9,3 +9,8 @@ assets/WhatsApp*
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# fotos originais dos médicos (pesadas); o site usa as versões otimizadas em assets/img/equipe/
+assets/anna.jpeg
+assets/julimar.PNG
+assets/luis.jpeg

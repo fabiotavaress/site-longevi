@@ -322,29 +322,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .split-text h2 { margin-bottom: 20px; }
 .split-text > p { font-size: 17.5px; }
 
-.media-panel { position: relative; overflow: hidden; border-radius: var(--radius-lg); min-height: 580px; }
-.media-cardio {
-  display: grid; place-items: center;
-  background: radial-gradient(120% 90% at 30% 10%, #0b3bb0 0%, var(--navy) 50%, var(--navy-900) 100%);
-  color: #fff;
-}
-.ecg {
-  position: absolute; left: 0; right: 0; bottom: 16%; width: 100%; height: 140px;
-  fill: none; stroke: var(--gold-300); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
-  stroke-dasharray: 1; stroke-dashoffset: 1;
-  animation: ecg 5s ease-in-out infinite;
-}
-@keyframes ecg {
-  0% { stroke-dashoffset: 1; opacity: 0; }
-  8% { opacity: .85; }
-  55% { stroke-dashoffset: 0; opacity: .85; }
-  80%, 100% { stroke-dashoffset: 0; opacity: 0; }
-}
-.media-center { position: relative; padding: 40px 40px 120px; text-align: center; }
-.media-center .icon-badge { margin-inline: auto; }
-.media-title { margin: 24px 0 8px; font-family: var(--serif); font-size: 32px; font-weight: 600; line-height: 1.15; color: #fff; }
-.media-sub { margin: 0; font-size: 12.5px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: var(--gold-300); }
-
 .features { display: grid; gap: 14px; margin: 30px 0 34px; }
 .features-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .feature {
@@ -368,28 +345,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .chips-dark li { background: rgba(255, 255, 255, .07); border-color: rgba(255, 255, 255, .2); color: #fff; }
 .center-block { margin-top: 56px; text-align: center; }
 .center-block .chips { justify-content: center; max-width: 840px; margin: 0 auto 40px; }
-
-/* Painel dos 6 pilares */
-.media-pillars {
-  display: flex; flex-direction: column; justify-content: center;
-  min-height: 0; padding: 44px 40px;
-  background: var(--cream); border: 1px solid #eee5d6;
-}
-.media-pillars::after {
-  content: ""; position: absolute; right: -70px; bottom: -60px; width: 300px; height: 380px;
-  background: url("../assets/img/emblema.png") center / contain no-repeat; opacity: .07; pointer-events: none;
-}
-.pillars-head { position: relative; display: flex; align-items: center; gap: 18px; margin-bottom: 28px; }
-.pillars-head p { margin: 0; font-size: 15px; line-height: 1.4; color: var(--muted); }
-.pillars-head strong { display: block; margin-top: 4px; font-family: var(--serif); font-size: 29px; font-weight: 600; line-height: 1.15; color: var(--ink); }
-.pillars { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-.pillars li {
-  display: flex; align-items: center; gap: 12px; padding: 15px 16px;
-  background: #fff; border: 1px solid #efe7da; border-radius: 14px; box-shadow: var(--shadow-sm);
-  font-size: 15px; font-weight: 700; line-height: 1.3; color: var(--ink);
-}
-.pillars .icon { width: 40px; height: 40px; padding: 9px; border-radius: 11px; background: var(--navy-50); color: var(--navy); }
-.pillars-foot { position: relative; margin: 26px 0 0; text-align: center; font-family: var(--serif); font-size: 23px; font-style: italic; color: var(--gold-700); }
 
 /* ---------- Acordeão (Como funciona) ---------- */
 .acc-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; max-width: 1000px; margin-inline: auto; align-items: start; }
@@ -438,7 +393,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .doctor-body { display: flex; flex: 1; flex-direction: column; padding: 28px 28px 30px; }
 .doctor-spec { margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; color: var(--gold-700); }
 .doctor-name { font-family: var(--serif); font-size: 34px; font-weight: 600; letter-spacing: 0; line-height: 1.1; }
-.doctor-quote { margin: 14px 0 22px; font-size: 15.5px; font-style: italic; line-height: 1.6; color: var(--muted); }
 .doctor-sub {
   display: flex; align-items: center; gap: 12px; margin: 0 0 14px;
   font-size: 12px; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; color: var(--ink);
@@ -634,8 +588,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 
   .split, .split-reverse { grid-template-columns: minmax(0, 1fr); gap: 48px; }
   .split-media { position: static; }
-  .media-panel { min-height: 420px; }
-  .media-pillars { min-height: 0; }
 
   .contact-grid { grid-template-columns: 1fr 1fr; }
   .contact-brand { grid-column: 1 / -1; }
@@ -672,19 +624,13 @@ ul { margin: 0; padding: 0; list-style: none; }
   .stamp-emblem { width: 24px; }
   .hero-chips { display: none; }
 
-  .num-grid, .grid-2, .acc-grid, .features-2, .exam-grid, .pillars { grid-template-columns: minmax(0, 1fr); }
+  .num-grid, .grid-2, .acc-grid, .features-2, .exam-grid { grid-template-columns: minmax(0, 1fr); }
   .num-card:last-child:nth-child(odd), .acc:last-child:nth-child(odd) { width: 100%; }
   .card, .num-card { padding: 26px 22px; }
   .num-card::before { left: 22px; }
   .acc summary { padding: 20px; font-size: 16px; }
   .acc-body { padding: 0 20px 22px; }
 
-  .media-panel { min-height: 300px; }
-  .media-center { padding: 28px 24px 96px; }
-  .ecg { bottom: 6px; height: 100px; }
-  .media-title { font-size: 27px; }
-  .media-pillars { padding: 32px 20px; }
-  .pillars-head strong { font-size: 25px; }
 
   .split-text .btn, .center-block .btn, .cta-block .btn { width: 100%; }
   .doctor-body { padding: 24px 22px 26px; }
@@ -703,7 +649,6 @@ ul { margin: 0; padding: 0; list-style: none; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .reveal { opacity: 1; translate: none; }
-  .ecg { stroke-dashoffset: 0; opacity: .85; }
 }
 
 /* Cada seção ocupa no mínimo uma tela (abaixo do cabeçalho), com o conteúdo
@@ -735,7 +680,7 @@ ul { margin: 0; padding: 0; list-style: none; }
    ========================================================= */
 a, button, summary { -webkit-tap-highlight-color: transparent; }
 .nav-cta { display: none; }
-.pillars-foot, .pillars-head strong, .media-title, .quote, .eyebrow { text-wrap: balance; }
+.quote, .eyebrow { text-wrap: balance; }
 
 @media (max-width: 1100px) {
   /* botão de agendar dentro do menu aberto */
@@ -761,13 +706,6 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
   .link-arrow { min-height: 44px; margin-top: 4px; }
   .reviews-foot a { min-height: 44px; }
   .footer-inner a { display: inline-block; padding: 10px 0; }
-
-  /* 6 pilares em duas colunas, mais compactos */
-  .pillars { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-  .pillars li { flex-direction: column; justify-content: center; gap: 8px; padding: 16px 10px; text-align: center; font-size: 14px; }
-
-  /* foto dos médicos mais baixa no celular */
-  .doctor-photo { aspect-ratio: 16 / 9; }
 
   /* no celular o Google mostra só um botão pequeno no mapa: sem recorte, o pino fica no centro */
   .map iframe { top: 0; height: 100%; }
@@ -970,4 +908,78 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
   .scroll-cue { bottom: calc(10px + 90px + (100lvh - 100svh)); padding: 4px 14px; }
   .scroll-cue span { display: none; }
   .hero-panel { padding-bottom: calc(18px + 26px + 90px + (100lvh - 100svh)); }
+}
+
+/* =========================================================
+   Fotos dos médicos
+   ========================================================= */
+/* Retrato grande nas seções de especialidade: moldura dourada deslocada + etiqueta com o nome */
+.doc-portrait { position: relative; max-width: 482px; margin: 0 auto; padding: 0 22px 22px 0; }
+.doc-portrait::before {
+  content: ""; position: absolute; inset: 22px 0 0 22px;
+  border: 1.5px solid var(--gold); border-radius: var(--radius-lg); opacity: .55; pointer-events: none;
+}
+.doc-portrait img {
+  position: relative; z-index: 1; width: 100%; aspect-ratio: 4 / 5; object-fit: cover;
+  border-radius: var(--radius-lg); background: var(--navy-50); box-shadow: var(--shadow-lg);
+}
+.doc-tag {
+  position: absolute; z-index: 2; left: -24px; bottom: 56px;
+  display: grid; gap: 5px; max-width: calc(100% - 40px);
+  padding: 14px 22px 15px 18px; border-left: 3px solid var(--gold); border-radius: 14px;
+  background: #fff; box-shadow: var(--shadow);
+}
+.doc-tag strong { font-family: var(--serif); font-size: 24px; font-weight: 600; line-height: 1.1; color: var(--ink); }
+.doc-tag span { font-size: 11px; font-weight: 800; letter-spacing: .14em; line-height: 1.4; text-transform: uppercase; color: var(--gold-700); }
+/* foto à direita (Geriatria): tudo espelhado */
+.split-reverse .doc-portrait { padding: 0 0 22px 22px; }
+.split-reverse .doc-portrait::before { inset: 22px 22px 0 0; }
+.split-reverse .doc-tag { left: auto; right: -24px; border-left: 0; border-right: 3px solid var(--gold); text-align: right; }
+@media (max-width: 1240px) {
+  .doc-tag { left: 16px; }
+  .split-reverse .doc-tag { right: 16px; }
+}
+
+/* Geriatria em azul: texto de um lado, foto do outro */
+.section-navy .split-text > p { color: rgba(255, 255, 255, .82); }
+.section-navy .feature { background: rgba(255, 255, 255, .06); border-color: rgba(255, 255, 255, .14); box-shadow: none; }
+.section-navy .feature h3 { color: #fff; }
+.section-navy .feature p { color: rgba(255, 255, 255, .72); }
+.section-navy .feature .icon-badge { background: var(--gold-grad); color: var(--navy-900); box-shadow: none; }
+.section-navy .doc-portrait::before { border-color: var(--gold-300); opacity: .5; }
+.section-navy .doc-portrait img { box-shadow: 0 30px 60px rgba(0, 8, 35, .45); }
+
+/* Corpo clínico: foto redonda com aro dourado sobre a faixa azul */
+.doctor-photo { aspect-ratio: auto; height: 232px; }
+.doctor-photo span { width: 166px; height: 166px; padding: 7px; }
+.doctor-photo img { border-radius: 50%; box-shadow: 0 14px 30px rgba(0, 8, 35, .35); }
+.doctor-spec, .doctor-name { text-align: center; }
+/* especialidade em até duas linhas (Dra. Anna): os nomes ficam alinhados entre os cards */
+.doctor-spec { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; min-height: 3.2em; line-height: 1.6; }
+@media (max-width: 720px) { .doctor-spec { min-height: 0; } }
+.doctor-name + .doctor-sub { margin-top: 22px; }
+
+/* Celular e tablet: a foto vem antes do texto em todas as especialidades */
+@media (max-width: 980px) {
+  .split-reverse .split-media { order: -1; }
+}
+@media (max-width: 640px) {
+  .doc-portrait, .split-reverse .doc-portrait { max-width: 400px; padding: 0 14px 14px 0; }
+  .doc-portrait::before, .split-reverse .doc-portrait::before { inset: 14px 0 0 14px; }
+  .doc-tag, .split-reverse .doc-tag {
+    left: 14px; right: auto; bottom: 30px; max-width: calc(100% - 42px);
+    padding: 11px 16px 12px 14px; border-left: 3px solid var(--gold); border-right: 0; text-align: left;
+  }
+  .doc-tag strong { font-size: 21px; }
+  .doc-tag span { font-size: 10.5px; letter-spacing: .1em; }
+
+  .doctor-photo { height: 200px; }
+  .doctor-photo span { width: 146px; height: 146px; padding: 6px; }
+}
+
+/* A seção azul cortava as decorações com overflow:hidden, o que travava a foto "grudada" (sticky)
+   80px abaixo do texto. Com clip a decoração continua cortada e a foto acompanha a rolagem. */
+.section-navy { overflow: clip; }
+@supports not (overflow: clip) {
+  .section-navy .split-media { position: static; }
 }
