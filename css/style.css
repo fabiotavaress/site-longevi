@@ -1029,3 +1029,13 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
     linear-gradient(180deg, rgba(248, 245, 239, .86) 0%, rgba(248, 245, 239, .7) 50%, rgba(248, 245, 239, .88) 100%),
     url("../assets/img/fundo-corpo-clinico.jpg") center / cover no-repeat;
 }
+
+/* Capa no celular: área branca com mais respiro para o texto; a área azul fica um pouco menor
+   (só em telas de altura normal; celulares baixos continuam como estavam) */
+@media (max-width: 640px) and (min-height: 701px) {
+  .hero-text { padding: 50px 0 46px; }
+  .hero-kicker { margin-bottom: 24px; }
+  .hero-sub { margin: 20px auto 34px; }
+  .hero .fineprint { margin-top: 14px; }
+  .hero-emblem { height: clamp(90px, 14svh, 130px); }
+}
