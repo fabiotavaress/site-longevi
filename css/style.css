@@ -1438,3 +1438,5 @@ h1, h2, h3, p, li, a, span { overflow-wrap: normal; word-break: normal; }
 /* computador: a 1ª linha da especialidade dos três cards na mesma altura (espaço de 2 linhas reservado,
    então os nomes continuam alinhados) */
 @media (min-width: 721px) { .doctor-spec { justify-content: flex-start; } }
+/* especialidades dos cards agora todas de uma linha: sem espaço reservado para a segunda */
+.doctor-spec { min-height: 0; }
