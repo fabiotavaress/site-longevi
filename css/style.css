@@ -1010,3 +1010,8 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
 /* Especialidades: sem altura de tela inteira (sobrava muito espaço em volta dos cards) */
 #especialidades.section { min-height: 0; padding-block: 80px; }
 @media (max-width: 640px) { #especialidades.section { padding-block: 56px; } }
+
+/* Capa: o espaçamento entre letras deixa um espaço sobrando depois da última letra e puxava
+   "Mais saúde, mais tempo" uns 2-3px para a esquerda do símbolo; o recuo igual na esquerda centraliza */
+.hero-panel-tag { padding-left: .38em; }
+@media (max-width: 640px) { .hero-panel-tag { padding-left: .3em; } }
