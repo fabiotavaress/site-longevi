@@ -1382,3 +1382,17 @@ h1, h2, h3, p, li, a, span { overflow-wrap: normal; word-break: normal; }
   .doc-tag strong { font-size: 17px; }
   .doc-tag span { font-size: 8.5px; letter-spacing: .06em; white-space: nowrap; }
 }
+
+/* Celular (com ou sem zoom): retrato quase quadrado, mostrando a cabeça inteira com folga em cima */
+@media (max-width: 640px) {
+  .doc-portrait img { aspect-ratio: 1 / 1; object-position: 50% 0%; }
+  #geriatria .doc-portrait img { object-position: 50% 12%; }
+  #estilo-de-vida .doc-portrait img { object-position: 50% 0%; }
+  .doc-tag, .split-reverse .doc-tag { bottom: 14px; padding: 9px 14px 10px 12px; }
+  .doc-tag strong { font-size: 19px; }
+  .doc-tag span { font-size: 9.5px; letter-spacing: .08em; }
+}
+@media (max-width: 360px) {
+  .doc-tag strong { font-size: 17px; }
+  .doc-tag span { font-size: 8.5px; letter-spacing: .06em; }
+}
