@@ -1,4 +1,38 @@
 /* Longevi · interações leves do site (sem dependências) */
+/* Ao atualizar a página (como no site do loteamento): volta direto para onde estava, sem a
+   rolagem suave "andando sozinha" e sem pular quando as fotos/avaliações terminam de carregar */
+(function () {
+  var KEY = 'scrollY:' + location.pathname;
+  try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch (e) {}
+  function save() { try { sessionStorage.setItem(KEY, String(Math.round(window.scrollY))); } catch (e) {} }
+  window.addEventListener('pagehide', save);
+  window.addEventListener('beforeunload', save);
+
+  var y = 0;
+  try { y = parseInt(sessionStorage.getItem(KEY), 10) || 0; } catch (e) {}
+  var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+  var isReload = nav ? nav.type === 'reload' || nav.type === 'back_forward' : true;
+  if (!y || !isReload || location.hash) return;
+
+  var root = document.documentElement;
+  function jump() {
+    var prev = root.style.scrollBehavior;
+    root.style.scrollBehavior = 'auto';
+    window.scrollTo(0, y);
+    root.style.scrollBehavior = prev;
+  }
+  jump();
+  /* se algo mudar de altura enquanto carrega, corrige (só se a pessoa ainda não rolou) */
+  var moved = false;
+  function onUser() { moved = true; }
+  window.addEventListener('wheel', onUser, { passive: true, once: true });
+  window.addEventListener('touchstart', onUser, { passive: true, once: true });
+  window.addEventListener('keydown', onUser, { once: true });
+  function fix() { if (!moved && Math.abs(window.scrollY - y) > 2) jump(); }
+  document.addEventListener('DOMContentLoaded', fix);
+  window.addEventListener('load', function () { fix(); setTimeout(fix, 600); setTimeout(fix, 1500); });
+})();
+
 (function () {
   'use strict';
 
