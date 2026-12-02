@@ -16,7 +16,7 @@ https://fabiotavaress.github.io/site-longevi/
 | `assets/img/equipe/` | Fotos dos médicos: retrato 4:5 (seções de especialidade) e rosto quadrado (`-rosto`, cards do corpo clínico) |
 | `assets/Logo_JPEG_0*.jpg` | Arquivos originais da logo |
 
-Seções, na ordem: hero · especialidades · avaliações · cinco motivos · cardiologia · geriatria · estilo de vida · exames · como funciona · corpo clínico · contato/mapa.
+Seções, na ordem: hero · especialidades · avaliações · cardiologia · geriatria · estilo de vida · exames · corpo clínico · contato/mapa.
 
 ## Como editar
 
