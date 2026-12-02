@@ -1299,3 +1299,15 @@ h1, h2, h3, p, li, a, span { overflow-wrap: normal; word-break: normal; }
 @media (max-width: 640px) and (max-height: 540px) {
   .scroll-cue { display: none; }
 }
+
+/* Celulares com zoom de tela (até 360px): exames também na horizontal (ícone à esquerda, nome à direita),
+   com margens laterais e ícone um pouco menores para "Eletrocardiograma" caber ao lado do ícone */
+@media (max-width: 360px) {
+  #exames > .container { padding-inline: 14px; }
+  #exames .exam-grid { gap: 8px; }
+  #exames .exam-grid .card { flex-direction: row; align-items: center; justify-content: flex-start; min-height: 60px; padding: 10px 6px 10px 8px; }
+  #exames .exam .card-head { flex-direction: row; align-items: center; gap: 6px; }
+  #exames .exam .icon-badge { width: 26px; height: 26px; border-radius: 8px; }
+  #exames .exam .icon-badge .icon { width: 14px; height: 14px; }
+  #exames .exam h3 { min-height: 0; font-size: clamp(10.5px, 3.3vw, 12px); }
+}
