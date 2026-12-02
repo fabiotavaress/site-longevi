@@ -1015,3 +1015,10 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
    "Mais saúde, mais tempo" uns 2-3px para a esquerda do símbolo; o recuo igual na esquerda centraliza */
 .hero-panel-tag { padding-left: .38em; }
 @media (max-width: 640px) { .hero-panel-tag { padding-left: .3em; } }
+
+/* Especialidades: rosto do médico ao lado do nome */
+.spec-doc { display: flex; align-items: center; gap: 12px; }
+.spec-doc img {
+  flex: none; width: 44px; height: 44px; border-radius: 50%; object-fit: cover;
+  border: 2px solid #fff; box-shadow: 0 0 0 1.5px var(--gold-300), 0 4px 10px rgba(0, 23, 87, .12);
+}
