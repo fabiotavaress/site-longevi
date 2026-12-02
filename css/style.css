@@ -1200,3 +1200,14 @@ h1, h2, h3, p, li, a, span { overflow-wrap: normal; word-break: normal; }
   .feature .icon-badge.sm { width: 30px; height: 30px; }
 }
 @media (max-width: 360px) { .feature { padding: 10px 6px; gap: 6px; } .feature h3 { font-size: 11.5px; letter-spacing: -.01em; } .feature .icon-badge.sm { width: 28px; height: 28px; } }
+
+/* Celulares com zoom de tela (largura de 320–380px): nada sai das caixinhas */
+@media (max-width: 380px) {
+  .exam-grid .card { padding: 16px 10px; }
+  .exam h3 { font-size: 13.5px; }
+}
+@media (max-width: 340px) {
+  .features, .features-2 { grid-template-columns: minmax(0, 1fr); }
+  .feature h3 { font-size: 13px; letter-spacing: 0; }
+  .exam h3 { font-size: 12.5px; }
+}
