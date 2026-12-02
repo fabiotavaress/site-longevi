@@ -1033,9 +1033,11 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
 /* Capa no celular: área branca com mais respiro para o texto; a área azul fica um pouco menor
    (só em telas de altura normal; celulares baixos continuam como estavam) */
 @media (max-width: 640px) and (min-height: 701px) {
-  .hero-text { padding: 50px 0 46px; }
-  .hero-kicker { margin-bottom: 24px; }
-  .hero-sub { margin: 20px auto 34px; }
-  .hero .fineprint { margin-top: 14px; }
-  .hero-emblem { height: clamp(90px, 14svh, 130px); }
+  .hero-text { padding: clamp(36px, 7.5svh, 70px) 0 clamp(32px, 7svh, 64px); }
+  .hero-kicker { margin-bottom: clamp(18px, 3svh, 28px); }
+  .hero-sub { margin: clamp(16px, 2.8svh, 24px) auto clamp(28px, 4.6svh, 40px); }
+  .hero .fineprint { margin-top: 16px; }
+  .hero-emblem { height: clamp(76px, 11svh, 116px); }
 }
+/* celulares estreitos (375px): título da capa em 2 linhas, como nos outros */
+@media (max-width: 380px) { .hero h1 { font-size: 26px; } }
