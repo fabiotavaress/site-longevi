@@ -1179,3 +1179,14 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
 }
 @media (max-width: 640px) { .spec-card .link-arrow { display: flex; align-items: center; justify-content: center; line-height: 0; } }
 .spec-card { cursor: pointer; }
+
+/* Celular: a seção do corpo clínico é alta e a foto "cover" ficava ampliada demais (estourada).
+   Aqui ela ocupa só o topo, em tamanho nítido, e se funde no creme para baixo (como nas especialidades) */
+@media (max-width: 640px) {
+  #corpo-clinico {
+    background:
+      linear-gradient(180deg, rgba(248, 245, 239, .72) 0, rgba(248, 245, 239, .86) 320px, var(--cream) 520px),
+      url("../assets/img/fundo-corpo-clinico.jpg?v=3") center top / auto 520px no-repeat,
+      var(--cream);
+  }
+}
