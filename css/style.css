@@ -1270,3 +1270,12 @@ h1, h2, h3, p, li, a, span { overflow-wrap: normal; word-break: normal; }
 .doctor .btn { gap: 8px; padding-inline: 14px; font-size: 13.5px; letter-spacing: .03em; }
 .doctor .btn .icon { width: 18px; height: 18px; }
 @media (max-width: 360px) { .doctor .btn { font-size: 12px; letter-spacing: .01em; padding-inline: 10px; } }
+
+/* Celular: botões "Agendar com Dr. Luís Henrique / Dra. Anna Luiza" sempre numa linha só */
+@media (max-width: 640px) {
+  .split-text .btn, .doctor .btn {
+    white-space: nowrap; gap: 7px; padding-inline: 10px;
+    font-size: clamp(10.5px, 3.45vw, 14.5px); letter-spacing: .02em;
+  }
+  .split-text .btn .icon, .doctor .btn .icon { width: 18px; height: 18px; }
+}
