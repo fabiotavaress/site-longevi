@@ -1440,3 +1440,19 @@ h1, h2, h3, p, li, a, span { overflow-wrap: normal; word-break: normal; }
 @media (min-width: 721px) { .doctor-spec { justify-content: flex-start; } }
 /* especialidades dos cards agora todas de uma linha: sem espaço reservado para a segunda */
 .doctor-spec { min-height: 0; }
+
+/* Chrome e outros (fora do Safari do iPhone): mesma capa do Safari, com a área azul continuando 90px
+   abaixo da tela, mas sem a sobra da barra de endereço que deixava azul demais */
+@media (max-width: 640px) {
+  html:not(.ios-safari) .hero-grid { min-height: calc(100vh - var(--header-h) - 1px + 90px); min-height: calc(100svh - var(--header-h) - 1px + 90px); }
+  html:not(.ios-safari) .hero-panel { padding-bottom: calc(66px + 90px); }
+  html:not(.ios-safari) .scroll-cue { bottom: calc(22px + 90px); }
+}
+@media (max-width: 640px) and (max-height: 700px) {
+  html:not(.ios-safari) .hero-panel { padding-bottom: calc(44px + 90px); }
+  html:not(.ios-safari) .scroll-cue { bottom: calc(10px + 90px); }
+}
+@media (max-width: 640px) and (max-height: 600px) {
+  html:not(.ios-safari) .hero-panel { padding-bottom: calc(38px + 90px); }
+  html:not(.ios-safari) .scroll-cue { bottom: calc(6px + 90px); }
+}
