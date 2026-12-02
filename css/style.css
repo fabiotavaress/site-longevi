@@ -1098,3 +1098,10 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
   .hero-emblem { height: clamp(64px, 12svh, 96px); }
 }
 @media (max-width: 340px) { .hero h1 { font-size: 23px; } .hero-sub { font-size: 14px; } }
+
+/* Corpo clínico: foto mais baixa (cartões menores), sem cortar os rostos */
+.doctor-photo span { aspect-ratio: 6 / 5; }
+.doctor-photo--luis-henrique img { object-position: 50% 22%; }
+.doctor-photo--anna-luiza img { object-position: 50% 38%; }
+.doctor-photo--julimar-franco img { object-position: 50% 8%; }
+@media (max-width: 640px) { .doctor-photo span { aspect-ratio: 5 / 4; } }
