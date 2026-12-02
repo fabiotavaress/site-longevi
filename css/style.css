@@ -1435,3 +1435,6 @@ h1, h2, h3, p, li, a, span { overflow-wrap: normal; word-break: normal; }
   html:not(.ios-safari) .hero-panel { padding-bottom: 38px; }
   html:not(.ios-safari) .scroll-cue { bottom: 6px; }
 }
+/* computador: a 1ª linha da especialidade dos três cards na mesma altura (espaço de 2 linhas reservado,
+   então os nomes continuam alinhados) */
+@media (min-width: 721px) { .doctor-spec { justify-content: flex-start; } }
