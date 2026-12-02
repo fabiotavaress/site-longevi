@@ -1396,3 +1396,14 @@ h1, h2, h3, p, li, a, span { overflow-wrap: normal; word-break: normal; }
   .doc-tag strong { font-size: 17px; }
   .doc-tag span { font-size: 8.5px; letter-spacing: .06em; }
 }
+
+/* Computador/tablet: cada item da formação ocupa a mesma altura (2 linhas), então as bolinhas
+   dos três cards ficam alinhadas na mesma linha */
+@media (min-width: 641px) {
+  .doctor-list { gap: 10px; }
+  .doctor-list li { min-height: 46px; align-items: center; }
+}
+@media (min-width: 641px) {
+  .doctor-list li { align-items: flex-start; }
+  .doctor-list li > span { padding-top: 6px; }
+}
