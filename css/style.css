@@ -1265,3 +1265,8 @@ h1, h2, h3, p, li, a, span { overflow-wrap: normal; word-break: normal; }
   #exames .exam .icon-badge { width: 30px; height: 30px; }
   #exames .exam h3 { font-size: 12px; }
 }
+
+/* Botões dos cards do corpo clínico com o nome completo: cabem numa linha */
+.doctor .btn { gap: 8px; padding-inline: 14px; font-size: 13.5px; letter-spacing: .03em; }
+.doctor .btn .icon { width: 18px; height: 18px; }
+@media (max-width: 360px) { .doctor .btn { font-size: 12px; letter-spacing: .01em; padding-inline: 10px; } }
