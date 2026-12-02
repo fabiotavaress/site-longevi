@@ -1079,3 +1079,13 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
   .doctor-photo { height: auto; padding-top: 28px; }
   .doctor-photo span { width: 60%; height: auto; padding: 0; }
 }
+
+/* Corpo clínico: foto inteira ocupando todo o topo do cartão (de ponta a ponta) */
+.doctor-photo { padding: 0; }
+.doctor-photo::before { display: none; }
+.doctor-photo span { width: 100%; border: 0; border-radius: 0; box-shadow: none; }
+.doctor-photo img { object-position: 50% 50%; }
+@media (max-width: 640px) {
+  .doctor-photo { padding: 0; }
+  .doctor-photo span { width: 100%; }
+}
