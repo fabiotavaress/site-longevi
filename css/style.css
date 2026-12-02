@@ -1062,3 +1062,20 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
   .contact-col .btn { width: 100%; justify-content: center; padding-left: 24px; }
   .contact-ig { margin-top: 10px; }
 }
+
+/* Corpo clínico: retrato vertical 4:5 (em vez do círculo), apoiado na base da faixa azul,
+   com fio dourado discreto; as três fotos com o mesmo tamanho */
+.doctor-photo { height: auto; padding: 34px 0 0; display: flex; align-items: flex-end; justify-content: center; }
+.doctor-photo span {
+  width: 64%; height: auto; aspect-ratio: 4 / 5; padding: 0; overflow: hidden;
+  border: 1px solid rgba(227, 199, 127, .6); border-bottom: 0; border-radius: 16px 16px 0 0;
+  background: var(--navy-50); box-shadow: 0 -12px 34px rgba(0, 8, 35, .35);
+}
+.doctor-photo img { width: 100%; height: 100%; object-fit: cover; border-radius: 0; box-shadow: none; }
+.doctor-photo--luis-henrique img { object-position: 50% 30%; }
+.doctor-photo--anna-luiza img { object-position: 50% 35%; }
+.doctor-photo--julimar-franco img { object-position: 50% 15%; }
+@media (max-width: 640px) {
+  .doctor-photo { height: auto; padding-top: 28px; }
+  .doctor-photo span { width: 60%; height: auto; padding: 0; }
+}
