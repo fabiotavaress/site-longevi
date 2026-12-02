@@ -1006,3 +1006,7 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
 .hero-team-text strong { font-size: 14px; color: var(--navy); }
 .hero-team-text span { font-size: 12.5px; color: var(--muted); }
 @media (max-width: 640px) { .hero-team { display: none; } }
+
+/* Especialidades: sem altura de tela inteira (sobrava muito espaço em volta dos cards) */
+#especialidades.section { min-height: 0; padding-block: 80px; }
+@media (max-width: 640px) { #especialidades.section { padding-block: 56px; } }
