@@ -1211,3 +1211,32 @@ h1, h2, h3, p, li, a, span { overflow-wrap: normal; word-break: normal; }
   .feature h3 { font-size: 13px; letter-spacing: 0; }
   .exam h3 { font-size: 12.5px; }
 }
+
+/* =========================================================
+   Celular: seção "Exames na clínica" refinada (computador não muda)
+   ========================================================= */
+@media (max-width: 640px) {
+  #exames .section-head { margin-bottom: 22px; }
+  #exames .eyebrow { margin-bottom: 12px; }
+  #exames .section-head h2 { font-size: 25px; line-height: 1.22; letter-spacing: -0.02em; }
+  #exames .section-head h2 .hl { display: block; }
+  #exames .lead { max-width: 300px; margin-top: 10px; font-size: 15px; line-height: 1.55; }
+
+  #exames .exam-grid { gap: 10px; }
+  #exames .exam-grid .card {
+    justify-content: flex-start; padding: 14px 12px 13px; border-radius: 14px;
+    box-shadow: 0 2px 8px rgba(0, 23, 87, .045);
+  }
+  #exames .exam .card-head { gap: 10px; }
+  #exames .exam .icon-badge { width: 36px; height: 36px; border-radius: 10px; box-shadow: 0 5px 12px rgba(0, 34, 126, .18); }
+  #exames .exam .icon-badge .icon { width: 18px; height: 18px; }
+  /* espaço de duas linhas reservado para o nome: todos os cartões ficam com a mesma altura e o nome no mesmo lugar */
+  #exames .exam h3 { min-height: 2.5em; font-size: 14px; line-height: 1.25; }
+
+  #exames .cta-block { margin-top: 22px; }
+}
+@media (max-width: 360px) {
+  #exames .exam-grid .card { padding: 12px 10px; }
+  #exames .exam h3 { font-size: 12.5px; }
+}
+@media (max-width: 640px) { #exames.section { min-height: 0; padding-block: 40px 44px; } }
