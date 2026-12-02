@@ -38,7 +38,7 @@ Depois abrir http://localhost:5500
 
 - [x] Fotos dos médicos
 - [ ] Foto da clínica/equipe para o painel azul da capa
-- [ ] Dra. Anna: incluir "Pós-graduação em Nutrologia (CNNutro), em andamento" quando começar (fevereiro de 2027)
+- [ ] Dr. Julimar: incluir "Pós-graduação em Nutrologia (CNNutro), em andamento" quando começar (fevereiro de 2027)
 - [ ] CRM do Dr. Luís Henrique
 - [ ] Diretor técnico (nome + CRM/RQE) no rodapé, exigido pelo CFM na publicidade de clínicas
 - [ ] Confirmar "Apenas consultas particulares" e quais médicos atendem online
