@@ -1279,3 +1279,23 @@ h1, h2, h3, p, li, a, span { overflow-wrap: normal; word-break: normal; }
   }
   .split-text .btn .icon, .doctor .btn .icon { width: 18px; height: 18px; }
 }
+
+/* Celulares com zoom de tela e pouca altura visível (barra grande do Safari): capa mais compacta,
+   para o símbolo não encostar na linha inclinada nem na setinha */
+@media (max-width: 640px) and (max-height: 600px) {
+  .hero-text { padding: 16px 0 14px; }
+  .hero-kicker { margin-bottom: 8px; }
+  .hero h1 { font-size: 22px; }
+  .hero-sub { margin: 8px auto 14px; font-size: 13.5px; line-height: 1.45; }
+  .hero .btn-lg { min-height: 48px; }
+  .hero .fineprint { margin-top: 8px; }
+  .hero-panel { padding-top: 48px; }
+  .hero-emblem { height: clamp(52px, 10svh, 76px); }
+  .hero-panel-tag { margin-top: 8px; }
+  .stamp { width: 64px; height: 64px; }
+  .stamp::before { inset: 16px; }
+  .stamp-emblem { width: 16px; }
+}
+@media (max-width: 640px) and (max-height: 540px) {
+  .scroll-cue { display: none; }
+}
