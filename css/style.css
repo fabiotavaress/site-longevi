@@ -1413,3 +1413,9 @@ h1, h2, h3, p, li, a, span { overflow-wrap: normal; word-break: normal; }
   .doctor-list li { min-height: 45px; line-height: 1.38; }
   .doctor-list li > span { padding-top: 5px; }
 }
+/* computador: um pouco mais de ar depois dos itens de duas linhas (sem perder o alinhamento) */
+@media (min-width: 641px) {
+  .doctor-list { gap: 8px; }
+  .doctor-list li { min-height: 46px; }
+  .doctor-list li > span { padding-top: 5px; }
+}
