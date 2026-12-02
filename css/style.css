@@ -1023,11 +1023,11 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
   border: 2px solid #fff; box-shadow: 0 0 0 1.5px var(--gold-300), 0 4px 10px rgba(0, 23, 87, .12);
 }
 
-/* Corpo clínico: foto de recepção de clínica (Unsplash), desfocada, com véu creme por cima */
+/* Corpo clínico: foto de consultório (Unsplash), desfocada, com véu creme por cima */
 #corpo-clinico {
   background:
-    linear-gradient(180deg, rgba(248, 245, 239, .86) 0%, rgba(248, 245, 239, .7) 50%, rgba(248, 245, 239, .88) 100%),
-    url("../assets/img/fundo-corpo-clinico.jpg") center / cover no-repeat;
+    linear-gradient(180deg, rgba(248, 245, 239, .8) 0%, rgba(248, 245, 239, .62) 50%, rgba(248, 245, 239, .82) 100%),
+    url("../assets/img/fundo-corpo-clinico.jpg?v=2") center / cover no-repeat;
 }
 
 /* Capa no celular: área branca com mais respiro para o texto; a área azul fica um pouco menor
