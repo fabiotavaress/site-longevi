@@ -1027,7 +1027,7 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
 #corpo-clinico {
   background:
     linear-gradient(180deg, rgba(248, 245, 239, .8) 0%, rgba(248, 245, 239, .62) 50%, rgba(248, 245, 239, .82) 100%),
-    url("../assets/img/fundo-corpo-clinico.jpg?v=2") center / cover no-repeat;
+    url("../assets/img/fundo-corpo-clinico.jpg?v=3") center / cover no-repeat;
 }
 
 /* Capa no celular: área branca com mais respiro para o texto; a área azul fica um pouco menor
