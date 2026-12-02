@@ -1041,3 +1041,24 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
 }
 /* celulares estreitos (375px): título da capa em 2 linhas, como nos outros */
 @media (max-width: 380px) { .hero h1 { font-size: 26px; } }
+
+/* Contato no celular: logo menor e cada bloco (Agendamento / Endereço) num cartão separado */
+@media (max-width: 640px) {
+  .contact-grid { gap: 16px; margin-bottom: 28px; padding-bottom: 0; border-bottom: 0; }
+  .contact-brand { margin-bottom: 12px; }
+  .contact-brand img { width: 170px; }
+  .contact-col {
+    padding: 26px 20px 24px; border: 1px solid var(--line); border-radius: 20px;
+    background: var(--soft); box-shadow: var(--shadow-sm);
+  }
+  .contact-title {
+    display: flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 14px;
+    font-size: 12.5px; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; color: var(--gold-700);
+  }
+  .contact-title::before, .contact-title::after { content: ""; width: 24px; height: 1px; background: currentColor; opacity: .5; }
+  .contact-text { font-size: 14px; }
+  .contact-phone { margin-bottom: 14px; font-size: 26px; }
+  .contact-hours, .contact-address { margin: 0 auto 20px; padding: 12px 14px; border-radius: 12px; background: #fff; font-size: 15px; width: fit-content; max-width: 100%; }
+  .contact-col .btn { width: 100%; justify-content: center; padding-left: 24px; }
+  .contact-ig { margin-top: 10px; }
+}
