@@ -7,12 +7,22 @@
   function save() { try { sessionStorage.setItem(KEY, String(Math.round(window.scrollY))); } catch (e) {} }
   window.addEventListener('pagehide', save);
   window.addEventListener('beforeunload', save);
+  /* guarda a posição também enquanto rola (no iPhone o aviso de saída nem sempre chega) */
+  var t = null;
+  window.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(save, 150); }, { passive: true });
+  /* links do menu (#cardiologia etc.): rola até a seção, mas tira o "#..." do endereço,
+     senão ao atualizar o navegador voltava para a última seção clicada */
+  function clearHash() {
+    if (location.hash) try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+  }
+  window.addEventListener('hashchange', function () { setTimeout(clearHash, 50); });
+  if (location.hash) window.addEventListener('load', function () { setTimeout(clearHash, 300); });
 
   var y = 0;
   try { y = parseInt(sessionStorage.getItem(KEY), 10) || 0; } catch (e) {}
   var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
   var isReload = nav ? nav.type === 'reload' || nav.type === 'back_forward' : true;
-  if (!y || !isReload || location.hash) return;
+  if (!y || !isReload) return;
 
   var root = document.documentElement;
   function jump() {
