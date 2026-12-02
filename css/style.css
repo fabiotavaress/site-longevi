@@ -1407,3 +1407,9 @@ h1, h2, h3, p, li, a, span { overflow-wrap: normal; word-break: normal; }
   .doctor-list li { align-items: flex-start; }
   .doctor-list li > span { padding-top: 6px; }
 }
+/* computador: mesma organização, com menos espaço entre os itens */
+@media (min-width: 641px) {
+  .doctor-list { gap: 4px; }
+  .doctor-list li { min-height: 45px; line-height: 1.38; }
+  .doctor-list li > span { padding-top: 5px; }
+}
