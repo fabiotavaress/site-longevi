@@ -1372,3 +1372,13 @@ h1, h2, h3, p, li, a, span { overflow-wrap: normal; word-break: normal; }
   .doctor-list .icon { width: 30px; height: 30px; padding: 6px; }
   .doctor-list li { gap: 10px; }
 }
+
+/* Zoom de tela: retratos das especialidades mais altos e etiqueta menor, sem esconder o rosto */
+@media (max-width: 360px) {
+  .doc-portrait img { aspect-ratio: 1 / 1; object-position: 50% 8%; }
+  #geriatria .doc-portrait img { object-position: 50% 22%; }
+  #estilo-de-vida .doc-portrait img { object-position: 50% 6%; }
+  .doc-tag, .split-reverse .doc-tag { left: 10px; bottom: 12px; padding: 8px 12px 9px 11px; max-width: calc(100% - 30px); }
+  .doc-tag strong { font-size: 17px; }
+  .doc-tag span { font-size: 8.5px; letter-spacing: .06em; white-space: nowrap; }
+}
