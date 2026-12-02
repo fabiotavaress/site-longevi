@@ -216,3 +216,13 @@
   window.addEventListener('scroll', update, { passive: true });
   window.addEventListener('resize', update);
 })();
+
+/* Cartões de especialidade: clicar em qualquer lugar do cartão abre a seção (não só a setinha) */
+document.querySelectorAll('.spec-card').forEach(function (card) {
+  var link = card.querySelector('.link-arrow');
+  if (!link) return;
+  card.addEventListener('click', function (e) {
+    if (e.target.closest('a')) return;
+    link.click();
+  });
+});

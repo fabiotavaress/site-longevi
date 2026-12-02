@@ -1178,3 +1178,4 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
   .spec-card .link-arrow .icon { width: 18px; height: 18px; margin: 0; }
 }
 @media (max-width: 640px) { .spec-card .link-arrow { display: flex; align-items: center; justify-content: center; line-height: 0; } }
+.spec-card { cursor: pointer; }
